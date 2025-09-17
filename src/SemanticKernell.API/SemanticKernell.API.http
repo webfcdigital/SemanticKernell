@@ -1,0 +1,6 @@
+@SemanticKernell.API_HostAddress = http://localhost:5116
+
+GET {{SemanticKernell.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
